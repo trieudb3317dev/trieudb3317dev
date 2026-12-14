@@ -28,3 +28,18 @@
     🚀 Visit My Portfolio
   </a>
 </p>
+
+## 🌐 My Project
+<a href="https://dev-share-web.vercel.app/">
+  <img
+    src="https://res.cloudinary.com/dmdzyoslx/image/upload/v1797255951/Screenshot_2026-12-14_204449_yvcofw.png"
+    alt="My Portfolio"
+    width="100%"
+  />
+</a>
+
+<p align="center">
+  <a href="https://trieudb-dev-portfolio.vercel.app/">
+    🚀 Visit My Project
+  </a>
+</p>
